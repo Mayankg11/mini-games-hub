@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Rock Paper Scissors</title>
+
+  <link rel="stylesheet" href="rps.css">
+
+</head>
+
+<body>
+
+  <div class="game-section">
+
+    <div class="game-box">
+
+      <h1 class="game-heading">
+        Rock Paper Scissors
+      </h1>
+
+      <p class="game-text">
+        Choose your move below
+      </p>
+
+      <div class="score-board">
+
+        <div class="score-card">
+          Wins :
+          <span id="wins">0</span>
+        </div>
+
+        <div class="score-card">
+          Losses :
+          <span id="losses">0</span>
+        </div>
+
+        <div class="score-card">
+          Ties :
+          <span id="ties">0</span>
+        </div>
+
+      </div>
+
+      <div class="buttons-area">
+
+        <button onclick="playGame('rock')">
+          Rock
+        </button>
+
+        <button onclick="playGame('paper')">
+          Paper
+        </button>
+
+        <button onclick="playGame('scissors')">
+          Scissors
+        </button>
+
+      </div>
+
+      <div class="result-box" id="resultBox">
+        Your result will appear here
+      </div>
+
+      <a href="index.html" class="back-button">
+        Back To Home
+      </a>
+
+    </div>
+
+  </div>
+
+  <script src="rps.js"></script>
+
+</body>
+
+</html>

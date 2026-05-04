@@ -1,0 +1,90 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#111827;
+  color:white;
+}
+
+.game-section{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+}
+
+.game-box{
+  width:100%;
+  max-width:700px;
+  background:#1f2937;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.game-heading{
+  font-size:45px;
+  margin-bottom:15px;
+}
+
+.game-text{
+  color:#cccccc;
+  margin-bottom:30px;
+}
+
+.score-board{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:30px;
+}
+
+.score-card{
+  background:#111827;
+  padding:15px 25px;
+  border-radius:12px;
+}
+
+.buttons-area{
+  display:flex;
+  justify-content:center;
+  gap:15px;
+  flex-wrap:wrap;
+  margin-bottom:30px;
+}
+
+button{
+  padding:12px 24px;
+  border:none;
+  border-radius:10px;
+  background:#ffb703;
+  cursor:pointer;
+  font-size:16px;
+}
+
+button:hover{
+  background:#ffd166;
+}
+
+.result-box{
+  background:#111827;
+  padding:20px;
+  border-radius:12px;
+  line-height:1.8;
+}
+
+.back-button{
+  display:inline-block;
+  margin-top:25px;
+  text-decoration:none;
+  color:white;
+  background:#374151;
+  padding:10px 20px;
+  border-radius:10px;
+}

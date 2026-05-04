@@ -1,0 +1,87 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#101820;
+  color:white;
+  min-height:100vh;
+  padding:40px 20px;
+}
+
+.main-section{
+  max-width:1200px;
+  margin:auto;
+}
+
+.main-heading{
+  text-align:center;
+  font-size:55px;
+  margin-bottom:15px;
+}
+
+.main-text{
+  text-align:center;
+  color:#cfcfcf;
+  margin-bottom:50px;
+}
+
+.games-area{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+  gap:30px;
+}
+
+.game-card{
+  background:#1d2b36;
+  padding:30px;
+  border-radius:20px;
+  transition:0.3s;
+}
+
+.game-card:hover{
+  transform:translateY(-8px);
+}
+
+.game-name{
+  font-size:30px;
+  margin-bottom:15px;
+}
+
+.game-info{
+  color:#dddddd;
+  margin-bottom:20px;
+  line-height:1.6;
+}
+.rules-box{
+  background:#101820;
+  padding:20px;
+  border-radius:15px;
+  margin-bottom:25px;
+}
+.rules-box h3{
+  margin-bottom:10px;
+  color:#ffb703;
+}
+.rules-box ul{
+  padding-left:18px;
+}
+.rules-box li{
+  margin-bottom:8px;
+}
+.play-button{
+  display:inline-block;
+  text-decoration:none;
+  background:#ffb703;
+  color:black;
+  padding:12px 22px;
+  border-radius:10px;
+  font-weight:bold;
+}
+
+.play-button:hover{
+  background:#ffd166;
+}

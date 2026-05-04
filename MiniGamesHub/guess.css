@@ -1,0 +1,43 @@
+body{
+  background:#0f172a;
+  color:white;
+  font-family:Arial;
+}
+
+.guess-box{
+  max-width:500px;
+  margin:100px auto;
+  background:#1e293b;
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+input{
+  width:250px;
+  padding:12px;
+  margin-top:20px;
+  border:none;
+  border-radius:10px;
+}
+
+button{
+  padding:12px 20px;
+  border:none;
+  border-radius:10px;
+  background:#ffb703;
+  margin-left:10px;
+}
+
+.result-area{
+  margin-top:25px;
+  background:#0f172a;
+  padding:20px;
+  border-radius:10px;
+}
+
+a{
+  display:inline-block;
+  margin-top:20px;
+  color:white;
+}
